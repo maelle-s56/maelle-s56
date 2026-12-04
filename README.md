@@ -7,6 +7,7 @@
 ## 🌿 À propos de moi
 
 Après **11 ans** en tant que musicienne intervenante et professeure de piano, j'ai engagé une reconversion professionnelle vers le développement web à **l'ENI École Informatique** (titre *Développeur Web et Web Mobile*, 2026).
+
 ⚠️ Je suis à la recherche un stage du 14 avril au 4 juin 2027.
 
 Du piano au code, j'ai gardé l'essentiel :
