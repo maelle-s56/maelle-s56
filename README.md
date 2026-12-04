@@ -7,6 +7,7 @@
 ## 🌿 À propos de moi
 
 Après **11 ans** en tant que musicienne intervenante et professeure de piano, j'ai engagé une reconversion professionnelle vers le développement web à **l'ENI École Informatique** (titre *Développeur Web et Web Mobile*, 2026).
+⚠️ Je suis à la recherche un stage du 14 avril au 4 juin 2027.
 
 Du piano au code, j'ai gardé l'essentiel :
 
@@ -16,7 +17,7 @@ Du piano au code, j'ai gardé l'essentiel :
 - 🌸 **La créativité** : trouver des chemins de traverse
 
 <!-- Séparateur -->
-<p align="center"><img src="separateur-ivy.svg" alt="" width="80%"></p>
+<p align="center"><img src="separateur-ivy-fin.svg" alt="" width="80%"></p>
 
 ## 🪴 Compétences
 
@@ -57,7 +58,7 @@ Du piano au code, j'ai gardé l'essentiel :
 
 
 <!-- Séparateur -->
-<p align="center"><img src="separateur-ivy.svg" alt="" width="80%"></p>
+<p align="center"><img src="separateur-ivy-fin.svg" alt="" width="80%"></p>
 
 ## 🏡 Mes projets
 
@@ -70,14 +71,14 @@ Du piano au code, j'ai gardé l'essentiel :
 > 🌼 Les graines sont plantées, les projets poussent au fil de la formation. Passez voir mes dépôts !
 
 <!-- Séparateur -->
-<p align="center"><img src="separateur-ivy.svg" alt="" width="80%"></p>
+<p align="center"><img src="separateur-ivy-fin.svg" alt="" width="80%"></p>
 
 ## 🌼 En dehors du code
 
 📖 Lectures SF et Fantasy &nbsp;·&nbsp; 🎲 Jeux de rôle &nbsp;·&nbsp; 🎮 Jeux vidéo &nbsp;·&nbsp; ✏️ Dessin &nbsp;·&nbsp; 🎹 Piano
 
 <!-- Séparateur -->
-<p align="center"><img src="separateur-ivy.svg" alt="" width="80%"></p>
+<p align="center"><img src="separateur-ivy-fin.svg" alt="" width="80%"></p>
 
 ## 📬 Me contacter
 
