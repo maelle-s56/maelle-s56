@@ -12,7 +12,7 @@
 </p>
 
 <!-- Séparateur -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=C5DABB&height=70&section=footer" alt="" /></p>
+<p align="center"><img src="separateur-ivy.svg" alt="" width="80%"></p>
 
 ## 🌿 À propos de moi
 
@@ -28,7 +28,7 @@ Du piano au code, j'ai gardé l'essentiel :
 - 🌸 **La créativité** : trouver des chemins de traverse
 
 <!-- Séparateur -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=C5DABB&height=70&section=footer" alt="" /></p>
+<p align="center"><img src="separateur-ivy.svg" alt="" width="80%"></p>
 
 ## 🪴 Compétences
 
@@ -67,10 +67,9 @@ Du piano au code, j'ai gardé l'essentiel :
 ![PhpStorm](https://img.shields.io/badge/PhpStorm-D9A441?style=flat-square&logo=phpstorm&logoColor=white)
 ![Eclipse](https://img.shields.io/badge/Eclipse-D9A441?style=flat-square&logo=eclipseide&logoColor=white)
 
-**📓 Méthodes** : Agile (Scrum) · Modélisation des données · UML · ORM Doctrine
 
 <!-- Séparateur -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=C5DABB&height=70&section=footer" alt="" /></p>
+<p align="center"><img src="separateur-ivy.svg" alt="" width="80%"></p>
 
 ## 🏡 Mes projets
 
@@ -83,14 +82,14 @@ Du piano au code, j'ai gardé l'essentiel :
 > 🌼 Les graines sont plantées, les projets poussent au fil de la formation. Passez voir mes dépôts !
 
 <!-- Séparateur -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=C5DABB&height=70&section=footer" alt="" /></p>
+<p align="center"><img src="separateur-ivy.svg" alt="" width="80%"></p>
 
 ## 🌼 En dehors du code
 
 📖 Lectures SF et Fantasy &nbsp;·&nbsp; 🎲 Jeux de rôle &nbsp;·&nbsp; 🎮 Jeux vidéo &nbsp;·&nbsp; ✏️ Dessin &nbsp;·&nbsp; 🎹 Piano
 
 <!-- Séparateur -->
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=C5DABB&height=70&section=footer" alt="" /></p>
+<p align="center"><img src="separateur-ivy.svg" alt="" width="80%"></p>
 
 ## 📬 Me contacter
 
