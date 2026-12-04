@@ -10,6 +10,7 @@ Après **11 ans** en tant que musicienne intervenante et professeure de piano, j
 
 ⚠️ Je suis à la recherche un stage du 14 avril au 4 juin 2027.
 
+
 Du piano au code, j'ai gardé l'essentiel :
 
 - 🌱 **La pédagogie et la vulgarisation** : expliquer simplement les choses compliquées
