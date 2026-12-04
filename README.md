@@ -6,7 +6,7 @@
 
 ## 🌿 À propos de moi
 
-Après **11 ans** comme musicienne intervenante et professeure de piano, j'ai changé de voie pour me former au développement web à **l'ENI École Informatique** (titre *Développeur Web et Web Mobile*, 2026).
+Après **11 ans** en tant que musicienne intervenante et professeure de piano, j'ai engagé une reconversion professionnelle vers le développement web à **l'ENI École Informatique** (titre *Développeur Web et Web Mobile*, 2026).
 
 Du piano au code, j'ai gardé l'essentiel :
 
