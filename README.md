@@ -3,20 +3,8 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=8DB580&height=230&section=header&text=Ma%C3%ABlle&fontSize=60&fontColor=FFF8EC&fontAlignY=38&desc=D%C3%A9veloppeuse%20Web%20et%20Web%20Mobile%20%F0%9F%8C%BF&descSize=20&descAlignY=60&descColor=FFF8EC" alt="Maëlle, Développeuse Web et Web Mobile" />
 </p>
 
-<p align="center">
-  🌿 &nbsp; 🪴 &nbsp; ☕ &nbsp; 🌼 &nbsp; 📚 &nbsp; 🎹 &nbsp; 🌳
-</p>
-
-<p align="center">
-  <em>« Un petit coin de code, entre piano, plantes et thé chaud. »</em>
-</p>
-
-<!-- Séparateur -->
-<p align="center"><img src="separateur-ivy.svg" alt="" width="80%"></p>
 
 ## 🌿 À propos de moi
-
-Bienvenue dans mon petit coin de GitHub ! 🏡
 
 Après **11 ans** comme musicienne intervenante et professeure de piano, j'ai changé de voie pour me former au développement web à **l'ENI École Informatique** (titre *Développeur Web et Web Mobile*, 2026).
 
