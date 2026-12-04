@@ -50,9 +50,7 @@ Du piano au code, j'ai gardé l'essentiel :
 **🧺 Outils et CMS**
 
 ![WordPress](https://img.shields.io/badge/WordPress-D9A441?style=flat-square&logo=wordpress&logoColor=white)
-![Git](https://img.shields.io/badge/Git-D9A441?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-D9A441?style=flat-square&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-D9A441?style=flat-square&logo=gitlab&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-D9A441?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-D9A441?style=flat-square&logo=intellijidea&logoColor=white)
 ![PhpStorm](https://img.shields.io/badge/PhpStorm-D9A441?style=flat-square&logo=phpstorm&logoColor=white)
